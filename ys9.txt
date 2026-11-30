@@ -30,7 +30,7 @@
 ],
 
 "lives":[
-{"name":"live9","type":0,"url":"https://wget.la/https://raw.githubusercontent.com/daji888/ys/master/live9.txt"},
+{"name":"live9","type":0,"url":"https://wget.la/https://raw.githubusercontent.com/daji888/ys/master/live9.txt","logo": "https://wget.la/https://raw.githubusercontent.com/fanmingming/live/main/tv/{name}.png"},
 {"name":"live99","type":0,"url":"https://wget.la/https://raw.githubusercontent.com/daji888/ys/master/live99.txt"},
 {"name":"live999","type":0,"url":"https://wget.la/https://raw.githubusercontent.com/daji888/ys/master/live999.txt","catchup":{"type":"append","source":"&playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"}},
 {"name":"CCSH/IPTV","type":0,"url":"https://wget.la/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live_lite.txt"},
