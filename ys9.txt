@@ -49,10 +49,10 @@
 {"name":"51zmt.top:8000","epg":"http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}"}
 ],
 
-"livelogos":[
-{"name":"fanmingming","logo": "https://wget.la/https://raw.githubusercontent.com/fanmingming/live/main/tv/{name}.png"},
-{"name":"vircloud","logo": "https://wget.la/https://raw.githubusercontent.com/vircloud/TVLogo/main/{name}.png"}
-],
+// "livelogos":[
+// {"name":"fanmingming","logo": "https://wget.la/https://raw.githubusercontent.com/fanmingming/live/main/tv/{name}.png"},
+// {"name":"vircloud","logo": "https://wget.la/https://raw.githubusercontent.com/vircloud/TVLogo/main/{name}.png"}
+// ],
 
 "rules": [
 {
